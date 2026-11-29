@@ -47,7 +47,7 @@ export default function Education() {
                       BS Software Engineering
                     </h3>
                     <p className="text-cyan-400 font-medium text-sm mt-1">
-                      UIT University
+                      UIT University, Karachi
                     </p>
                   </div>
                   <span className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 rounded-full whitespace-nowrap self-start">

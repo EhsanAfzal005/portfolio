@@ -1,6 +1,6 @@
 # Ehsan Afzal - Portfolio
 
-A modern, dark-themed professional portfolio website built for a backend-focused full-stack developer.
+A modern, dark-themed professional portfolio website built for an AI & Full Stack Developer specializing in RAG, LLMs, MERN stack, and workflow automation.
 
 ## Tech Stack
 - **Framework:** React 18

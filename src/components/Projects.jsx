@@ -2,6 +2,22 @@ import { useInView } from '../hooks/useInView';
 
 const projects = [
   {
+    title: 'DocGuru',
+    subtitle: 'AI Document Intelligence Platform (RAG)',
+    status: 'Near Completion',
+    statusNote: 'Finalizing · Going to be deployed soon',
+    description:
+      'A multi-tenant AI document intelligence SaaS where teams upload PDF, DOCX, and TXT files into dedicated knowledge bases and get streamed AI answers with page-level source citations. Engineered an end-to-end RAG pipeline featuring queued ingestion with BullMQ and Redis, text chunking, vector embeddings in PostgreSQL (pgvector), and hybrid retrieval combining cosine similarity with keyword ranking. Built with JWT authentication, role-based access control (RBAC), workspace data isolation, Zod validation, rate limiting, and Docker packaging.',
+    tech: ['Next.js', 'Node.js', 'Express.js', 'PostgreSQL', 'pgvector', 'Prisma', 'Redis', 'BullMQ', 'OpenAI API', 'Docker', 'JWT & RBAC', 'Zod'],
+    gradient: 'from-amber-500 to-cyan-500',
+    iconColor: 'text-amber-400',
+    icon: (
+      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m5.231 13.481L15 17.25m-4.5-15H5.625c-.621 0-1.125.504-1.125 1.125v16.5c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9zm3.75 11.625a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z" />
+      </svg>
+    ),
+  },
+  {
     title: 'PairPilot IDE',
     subtitle: 'Real-Time Collaborative Web IDE',
     description:
@@ -69,8 +85,8 @@ export default function Projects() {
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-emerald-400">Built</span>
           </h2>
           <p className="text-neutral-400 max-w-2xl mx-auto text-base sm:text-lg">
-            A selection of projects that showcase my skills in full-stack
-            development, system design, and AI integration.
+            A selection of projects showcasing my work in AI &amp; RAG systems,
+            full-stack architecture, and production integrations.
           </p>
         </div>
 
@@ -88,16 +104,28 @@ export default function Projects() {
                 <div className="flex flex-col lg:flex-row gap-6 lg:gap-10">
                   {/* Left - Project Info */}
                   <div className="flex-1">
-                    <div className="flex items-center gap-3 mb-4">
-                      <div className={`w-12 h-12 rounded-xl bg-neutral-800 ${project.iconColor} flex items-center justify-center`}>
-                        {project.icon}
+                    <div className="flex items-start sm:items-center justify-between gap-3 flex-wrap mb-4">
+                      <div className="flex items-center gap-3">
+                        <div className={`w-12 h-12 rounded-xl bg-neutral-800 ${project.iconColor} flex items-center justify-center`}>
+                          {project.icon}
+                        </div>
+                        <div>
+                          <h3 className="text-xl sm:text-2xl font-bold text-white group-hover:text-cyan-400 transition-colors duration-300">
+                            {project.title}
+                          </h3>
+                          <p className="text-sm text-neutral-500">{project.subtitle}</p>
+                        </div>
                       </div>
-                      <div>
-                        <h3 className="text-xl sm:text-2xl font-bold text-white group-hover:text-cyan-400 transition-colors duration-300">
-                          {project.title}
-                        </h3>
-                        <p className="text-sm text-neutral-500">{project.subtitle}</p>
-                      </div>
+
+                      {project.status && (
+                        <span className="inline-flex items-center gap-2 px-3 py-1 text-xs font-semibold text-amber-300 bg-amber-500/10 border border-amber-500/30 rounded-full">
+                          <span className="relative flex h-2 w-2">
+                            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75" />
+                            <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-400" />
+                          </span>
+                          {project.status}
+                        </span>
+                      )}
                     </div>
 
                     <p className="text-neutral-400 leading-relaxed mb-6 text-sm sm:text-base">
@@ -165,6 +193,15 @@ export default function Projects() {
                             <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
                           </svg>
                         </a>
+                      )}
+
+                      {project.statusNote && (
+                        <span className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-amber-300 bg-amber-950/30 border border-amber-900/50 rounded-lg">
+                          <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.448 14.9 14.9 0 01.06-.312m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.493 4.493 0 004.306-1.758M16.5 9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z" />
+                          </svg>
+                          {project.statusNote}
+                        </span>
                       )}
                     </div>
                   </div>

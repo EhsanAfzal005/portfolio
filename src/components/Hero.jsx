@@ -27,7 +27,7 @@ export default function Hero() {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75" />
             <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-500" />
           </span>
-          Open to opportunities
+          Open to AI &amp; Full Stack roles
         </div>
 
         {/* Name */}
@@ -46,8 +46,8 @@ export default function Hero() {
             isInView ? 'animate-fade-in-up delay-200' : 'opacity-0'
           }`}
         >
-          Backend-Focused{' '}
-          <span className="text-cyan-400">Full Stack Developer</span>
+          <span className="text-cyan-400">AI &amp; Full Stack</span>{' '}
+          Developer
         </p>
 
         {/* Tagline */}
@@ -56,7 +56,7 @@ export default function Hero() {
             isInView ? 'animate-fade-in-up delay-300' : 'opacity-0'
           }`}
         >
-          Building scalable, secure web systems crafting robust APIs and bringing ideas to life with clean, efficient code.
+          RAG &amp; LLM Integration · MERN Stack · Automation (n8n). Building intelligent AI products, scalable web applications, and automated workflows.
         </p>
 
         {/* Buttons */}
@@ -92,7 +92,7 @@ export default function Hero() {
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
               </svg>
-              Download Resume
+              Download CV
             </span>
           </a>
         </div>

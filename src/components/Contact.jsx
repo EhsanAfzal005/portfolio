@@ -13,6 +13,16 @@ const contactInfo = [
     ),
   },
   {
+    label: 'Phone',
+    value: '+92 318 3501327',
+    href: 'tel:+923183501327',
+    icon: (
+      <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+      </svg>
+    ),
+  },
+  {
     label: 'GitHub',
     value: 'github.com/EhsanAfzal005',
     href: 'https://github.com/EhsanAfzal005',
@@ -132,9 +142,9 @@ export default function Contact() {
             {/* Extra note */}
             <div className="p-5 bg-neutral-900/30 border border-neutral-800 rounded-xl">
               <p className="text-sm text-neutral-400 leading-relaxed">
-                <span className="text-cyan-400 font-medium">Currently open</span> to
-                full-time opportunities, freelance projects, and collaborative work.
-                Feel free to reach out!
+                <span className="text-cyan-400 font-medium">Available immediately</span>{' '}
+                for full-time AI &amp; Full Stack Developer roles (in-person in Karachi),
+                automation projects, and collaborative work. Feel free to reach out!
               </p>
             </div>
           </div>
