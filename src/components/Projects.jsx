@@ -9,6 +9,7 @@ const projects = [
     description:
       'A multi-tenant AI document intelligence SaaS where teams upload PDF, DOCX, and TXT files into dedicated knowledge bases and get streamed AI answers with page-level source citations. Engineered an end-to-end RAG pipeline featuring queued ingestion with BullMQ and Redis, text chunking, vector embeddings in PostgreSQL (pgvector), and hybrid retrieval combining cosine similarity with keyword ranking. Built with JWT authentication, role-based access control (RBAC), workspace data isolation, Zod validation, rate limiting, and Docker packaging.',
     tech: ['Next.js', 'Node.js', 'Express.js', 'PostgreSQL', 'pgvector', 'Prisma', 'Redis', 'BullMQ', 'OpenAI API', 'Docker', 'JWT & RBAC', 'Zod'],
+    github: 'https://github.com/EhsanAfzal005/DocGuru',
     gradient: 'from-amber-500 to-cyan-500',
     iconColor: 'text-amber-400',
     icon: (
